@@ -1,7 +1,7 @@
 import pdfplumber
 import json
 
-pdf_path = r"c:\Users\saurabh.nagaich\Downloads\DotNet_Developer_3Years_CSharp_SQL 1 1.pdf"
+pdf_path = r"DotNet_Developer_3Years_CSharp_SQL 1 1.pdf"
 
 with pdfplumber.open(pdf_path) as pdf:
     text = ""

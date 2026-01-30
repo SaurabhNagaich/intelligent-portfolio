@@ -1,3 +1,71 @@
 {
+    "personal_info": {
+        "name": "Saurabh Nagaich",
+        "title": "Software Developer",
+        "email": "nagaichsaurabh320@gmail.com",
+        "phone": "+91-9696780704",
+        "linkedin": "https://www.linkedin.com/in/saurabh-nagaich-38b9ab192",
+        "github": "https://github.com/SaurabhNagaich"
+    },
+    "profile": "Results-driven Software Developer with 3+ years of experience in designing and delivering scalable, high-performance FinTech and payment processing systems. Strong expertise in .NET Core, C#, microservices, and event-driven architecture, with hands-on experience in real-time credit card authorization platforms across major payment networks. Proven ability to improve system efficiency, reliability, and compliance while collaborating effectively in Agile, cross-functional teams.",
+    "skills": {
+        "languages_frameworks": ["C#", ".NET Core", "ASP.NET MVC", "ASP.NET Web API"],
+        "architecture": ["Microservices", "RESTful APIs", "Event-Driven Architecture"],
+        "databases_caching": ["Microsoft SQL Server", "T-SQL", "CockroachDB", "Redis"],
+        "tools": ["Git", "GitHub", "Postman", "Swagger", "Jira"],
+        "others": ["Azure", "Docker/Podman", "CI/CD", "FinTech", "Kafka"]
+    },
+    "work_experience": [
+        {
+            "position": "Software Development",
+            "company": "CoreCard Software, Inc.",
+            "period": "2025 - PRESENT",
+            "responsibilities": [
+                "Architected and developed real-time credit card authorization systems across Visa, Mastercard, Amex, Discover, Pulse, and Star, ensuring 99.9% uptime and zero-defect transaction processing",
+                "Built and scaled .NET Core microservices with event-driven architecture (Apache Kafka), handling 10,000+ TPS with sub-100ms latency in production environments",
+                "Optimized high-volume transaction workflows using CockroachDB (Distributed SQL) and Redis caching, reducing database response time by 60% and improving overall system efficiency"
+            ]
+        },
+        {
+            "position": "Associate Software Developer",
+            "company": "CoreCard Software, Inc.",
+            "period": "2024 - 2025",
+            "responsibilities": [
+                "Developed and maintained RESTful APIs using ASP.NET Web API for payment processing systems supporting 50+ banking clients, improving authorization accuracy by 25%",
+                "Strengthened code quality and release stability through T-SQL optimization and Git/GitHub workflows, earning Employee of the Month and Annual Excellence Award"
+            ]
+        },
+        {
+            "position": "Software Trainee",
+            "company": "CoreCard Software, Inc.",
+            "period": "2023 - 2024",
+            "responsibilities": [
+                "Designed and developed web modules using ASP.NET MVC, JavaScript, and jQuery, reducing page load time by 30% and improving user experience",
+                "Built strong fundamentals in SQL Server data modeling and query optimization for payment transaction records in enterprise applications"
+            ]
+        }
+    ],
+    "certifications": [
+        "Microsoft SQL Server",
+        "Full-Stack Integration",
+        "Microsoft Azure AI Fundamentals (AI-900)"
+    ],
+    "awards": [
+        "Employee of the Month",
+        "Annual Excellence Award",
+        "Runner-Up – Web Designing Competition"
+    ],
+    "education": [
+        {
+            "degree": "Master of Business Management",
+            "institution": "Shoolini University",
+            "period": "2024 - 2026"
+        },
+        {
+            "degree": "Bachelor of Technology (B.Tech)",
+            "institution": "Rajiv Gandhi Proudyogiki Vishwavidyalaya",
+            "period": "2019 - 2023"
+        }
+    ],
     "resume_text": "SAURABH NAGAICH\nSOFTWARE DEVELOPER\nPROFILE\nCONTACT\nResults-driven Software Developer with 3+ years of experience in\n+91-9696780704\ndesigning and delivering scalable, high-performance FinTech and payment\nnagaichsaurabh320@gmail.com processing systems. Strong expertise in .NET Core, C#, microservices, and\nevent-driven architecture, with hands-on experience in real-time credit\nLinkedin Profile\ncard authorization platforms across major payment networks. Proven\nability to improve system efficiency, reliability, and compliance while\ncollaborating effectively in Agile, cross-functional teams.\nSKILLS\nL anguages & Frameworks:\nWORK EXPERIENCE\nC#, .NET Core, ASP.NET MVC,\nSoftware Development 2025 - PRESENT\nASP.NET Web API\nCoreCard Software, Inc.\nArchitecture Architected and developed real-time credit card authorization systems\nMicroservices, RESTful APIs, Event- across Visa, Mastercard, Amex, Discover, Pulse, and Star, ensuring\n99.9% uptime and zero-defect transaction processing\nDriven Architecture\nBuilt and scaled .NET Core microservices with event-driven\nDatabases & Caching: architecture (Apache Kafka), handling 10,000+ TPS with sub-100ms\nMicrosoft SQL Server, T-SQL, latency in production environments\nOptimized high-volume transaction workflows using CockroachDB\nCockroachDB, Redis\n(Distributed SQL) and Redis caching, reducing database response time\nTools:\nby 60% and improving overall system efficiency.\nGit, GitHub, Postman, Swagger, Jira\nAssociate Software Developer\nOthers:\nAzure, Docker/Podman, CI/CD, CoreCard Software, Inc. 2024 - 2025\nDeveloped and maintained RESTful APIs using ASP.NET Web API for\nFinTech, Kafka\npayment processing systems supporting 50+ banking clients,\nCERTIFICATION improving authorization accuracy by 25%\nStrengthened code quality and release stability through T-SQL\nFull-Stack Integration optimization and Git/GitHub workflows, earning Employee of the\nMonth and Annual Excellence Award.\nMicrosoft SQL Server Software Trainee\nCoreCard Software, Inc. 2023 - 2024\nMicrosoft Azure AI\nFundamentals (AI-900) Designed and developed web modules using ASP.NET MVC,\nJavaScript, and jQuery, reducing page load time by 30% and improving\nuser experience\nAWARDS AND HONOR\nBuilt strong fundamentals in SQL Server data modeling and query\nEmployee of the Month optimization for payment transaction records in enterprise applications\nAnnual Excellence Award EDUCATION\n\u2013 Amazing Addition\nMaster of Business Management\nRunner-Up \u2013 Web Shoolini University 2024 - 2026\nDesigning Competition\nBachelor of Technology (B.Tech)\nRajiv Gandhi Proudyogiki Vishwavidyalaya 2019 - 2023\n"
 }
