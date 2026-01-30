@@ -10,6 +10,15 @@
   margin: 0 auto;
 }
 
+.profile-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  object-fit: cover;
+  border: 3px solid white;
+}
+
 .hero h1 {
   font-size: 3rem;
   margin-bottom: 0.5rem;

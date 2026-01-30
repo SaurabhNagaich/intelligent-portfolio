@@ -1,0 +1,38 @@
+.awards {
+  padding: 4rem 2rem;
+  background: #f9f9f9;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.awards h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.awards-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.award {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.award h3 {
+  color: #ffc107;
+  margin-bottom: 0.5rem;
+}
+
+.award p {
+  margin: 0.5rem 0;
+  color: #666;
+}

@@ -19,6 +19,28 @@
   color: #666;
 }
 
+.client-btn {
+  display: block;
+  margin: 0 auto 2rem;
+  padding: 1rem 2rem;
+  background: #28a745;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.client-btn:hover:not(:disabled) {
+  background: #218838;
+}
+
+.client-btn:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
 .chat-window {
   border: 1px solid #ddd;
   border-radius: 8px;

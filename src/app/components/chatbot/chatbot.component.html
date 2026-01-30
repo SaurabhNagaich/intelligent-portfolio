@@ -1,7 +1,8 @@
-<section class="chatbot">
+<section class="chatbot" id="chatbot">
   <div class="container">
     <h2>AI HR Assistant</h2>
     <p>Ask me anything about Saurabh's skills, experience, projects, or suitability for roles.</p>
+    <button class="client-btn" (click)="startClientMode()" [disabled]="chatbotService.isClientMode">🚀 Get a Project Quote / Hire Saurabh</button>
     <div class="chat-window">
       <div class="messages">
         <div *ngFor="let message of messages" class="message" [class.user]="message.isUser">

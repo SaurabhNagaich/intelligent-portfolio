@@ -15,7 +15,12 @@ export class ChatbotComponent {
   userInput = '';
   isLoading = false;
 
-  constructor(private chatbotService: ChatbotService) {}
+  constructor(public chatbotService: ChatbotService) {}
+
+  startClientMode() {
+    const greeting = this.chatbotService.startClientMode();
+    this.messages.push({ text: greeting, isUser: false });
+  }
 
   sendMessage() {
     if (!this.userInput.trim()) return;

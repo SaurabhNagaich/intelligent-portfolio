@@ -7,6 +7,9 @@ import { SkillsComponent } from './components/skills/skills.component';
 import { ProjectsComponent } from './components/projects/projects.component';
 import { CertificationsComponent } from './components/certifications/certifications.component';
 import { PublicationsComponent } from './components/publications/publications.component';
+import { VolunteeringComponent } from './components/volunteering/volunteering.component';
+import { HonorsComponent } from './components/honors/honors.component';
+import { AwardsComponent } from './components/awards/awards.component';
 import { ChatbotComponent } from './components/chatbot/chatbot.component';
 import { ContactComponent } from './components/contact/contact.component';
 
@@ -22,6 +25,9 @@ import { ContactComponent } from './components/contact/contact.component';
     ProjectsComponent,
     CertificationsComponent,
     PublicationsComponent,
+    VolunteeringComponent,
+    HonorsComponent,
+    AwardsComponent,
     ChatbotComponent,
     ContactComponent
   ],

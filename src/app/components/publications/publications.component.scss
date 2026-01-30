@@ -14,7 +14,51 @@
   color: #333;
 }
 
-.publications p {
-  text-align: center;
+.publications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.publication {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.publication h3 {
+  color: #007bff;
+  margin-bottom: 0.5rem;
+}
+
+.publication p {
+  margin: 0.5rem 0;
   color: #666;
+  text-align: left;
+}
+
+.publication ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.publication li {
+  margin: 0.5rem 0;
+  color: #666;
+}
+
+.publication a {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  transition: background 0.3s;
+}
+
+.publication a:hover {
+  background: #0056b3;
 }

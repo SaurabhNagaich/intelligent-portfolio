@@ -1,0 +1,38 @@
+.honors {
+  padding: 4rem 2rem;
+  background: #fff;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.honors h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.honors-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.honor {
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.honor h3 {
+  color: #28a745;
+  margin-bottom: 0.5rem;
+}
+
+.honor p {
+  margin: 0.5rem 0;
+  color: #666;
+}
