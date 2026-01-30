@@ -55,11 +55,7 @@
               "src/styles.scss"
             ],
             "scripts": [],
-            "server": "src/main.server.ts",
-            "prerender": true,
-            "ssr": {
-              "entry": "server.ts"
-            }
+            "baseHref": "/intelligent-portfolio/"
           },
           "configurations": {
             "production": {
@@ -124,5 +120,8 @@
         }
       }
     }
+  },
+  "cli": {
+    "analytics": "134db26f-9197-451e-954e-596c354cdacd"
   }
 }

@@ -1,0 +1,24 @@
+<section class="chatbot">
+  <div class="container">
+    <h2>AI HR Assistant</h2>
+    <p>Ask me anything about Saurabh's skills, experience, projects, or suitability for roles.</p>
+    <div class="chat-window">
+      <div class="messages">
+        <div *ngFor="let message of messages" class="message" [class.user]="message.isUser">
+          {{ message.text }}
+        </div>
+        <div *ngIf="isLoading" class="message bot">Thinking...</div>
+      </div>
+      <div class="input-area">
+        <input
+          type="text"
+          [(ngModel)]="userInput"
+          (keyup.enter)="sendMessage()"
+          placeholder="Ask a question..."
+          [disabled]="isLoading"
+        >
+        <button (click)="sendMessage()" [disabled]="isLoading || !userInput.trim()">Send</button>
+      </div>
+    </div>
+  </div>
+</section>

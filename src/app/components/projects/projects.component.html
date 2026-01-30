@@ -1,0 +1,18 @@
+<section class="projects">
+  <div class="container">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div *ngFor="let repo of repos" class="project-card">
+        <h3>{{ repo.name }}</h3>
+        <p>{{ repo.description || 'No description available' }}</p>
+        <div class="project-links">
+          <a [href]="repo.html_url" target="_blank" class="btn">View on GitHub</a>
+          <a *ngIf="repo.homepage" [href]="repo.homepage" target="_blank" class="btn">Live Demo</a>
+        </div>
+        <div class="topics" *ngIf="repo.topics.length">
+          <span *ngFor="let topic of repo.topics" class="topic">{{ topic }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
