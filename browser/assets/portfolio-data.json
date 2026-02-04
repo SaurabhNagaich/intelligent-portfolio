@@ -17,7 +17,8 @@
             "architecture": ["Microservices", "RESTful APIs", "Event-Driven Architecture"],
             "databases_caching": ["Microsoft SQL Server", "T-SQL", "CockroachDB", "Redis"],
             "tools": ["Git", "GitHub", "Postman", "Swagger", "Jira"],
-            "others": ["Azure", "Docker/Podman", "CI/CD", "FinTech", "Kafka", "Python", "Django", "HTML", "CSS", "JavaScript"]
+            "others": ["Azure", "Docker/Podman", "CI/CD", "FinTech", "Kafka", "Python", "Django", "HTML", "CSS", "JavaScript"],
+            "ai": ["Generative AI (e.g., ChatGPT)", "Agentic AI (e.g., GitHub Copilot)"]
         },
         "work_experience": [
             {
